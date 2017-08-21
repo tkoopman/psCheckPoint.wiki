@@ -4,10 +4,10 @@
 
 | API Command | PowerShell Command        | Status      |
 |-------------|---------------------------|-------------|
-| login       | Open-CheckPointSession    | Complete    |
+| login       | Open-CheckPointSession    | Completed   |
 | publish     | Publish-CheckPointSession | In Progress |
 | discard     | Remove-CheckPointSession  | In Progress |
-| logout      | Close-CheckPointSession   | In Progress |
+| logout      | Close-CheckPointSession   | Completed   |
 | keepalive   | Send-CheckPointKeepAlive  | Not Started |
 
 ### Session
@@ -16,7 +16,7 @@
 |--------------|---------------------------|-------------|
 | show-session | Get-CheckPointSession     | Not Started |
 | set-session  | Set-CheckPointSession     | Not Started |
-| continue-session-in-smartconsole | Close-CheckPointSession | In Progress |
+| continue-session-in-smartconsole | Close-CheckPointSession | Completed   |
 
 
 
