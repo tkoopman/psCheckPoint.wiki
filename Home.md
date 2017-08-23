@@ -6,7 +6,7 @@
 |-------------|-----------------------------|    :---:    |
 | login       | `Open-CheckPointSession`    |      Y      |
 | publish     | `Publish-CheckPointSession` |      N      |
-| discard     | `Remove-CheckPointSession`  |      N      |
+| discard     | `Reset-CheckPointSession`   |      Y      |
 | logout      | `Close-CheckPointSession`   |      Y      |
 | keepalive   | `Send-CheckPointKeepAlive`  |      N      |
 
@@ -34,11 +34,11 @@
 
 | API Command | PowerShell Command      | Implemented |
 |-------------|-------------------------|    :---:    |
-| add-host    | `New-CheckPointHost`    |      N      |
-| show-host   | `Get-CheckPointHost`    |      N      |
-| set-host    | `Set-CheckPointHost`    |      N      |
-| delete-host | `Remove-CheckPointHost` |      N      |
-| show-hosts  | `Get-CheckPointHosts`   |      N      |
+| add-host    | `New-CheckPointHost`    |      Y      |
+| show-host   | `Get-CheckPointHost`    |      Y      |
+| set-host    | `Set-CheckPointHost`    |      Y      |
+| delete-host | `Remove-CheckPointHost` |      Y      |
+| show-hosts  | `Get-CheckPointHosts`   |      Y      |
 
 ### Network
 
