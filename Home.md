@@ -5,10 +5,10 @@
 | API Command | PowerShell Command          | Implemented |
 |-------------|-----------------------------|    :---:    |
 | login       | `Open-CheckPointSession`    |      Y      |
-| publish     | `Publish-CheckPointSession` |      N      |
+| publish     | `Publish-CheckPointSession` |      Y      |
 | discard     | `Reset-CheckPointSession`   |      Y      |
 | logout      | `Close-CheckPointSession`   |      Y      |
-| keepalive   | `Send-CheckPointKeepAlive`  |      N      |
+| keepalive   | `Send-CheckPointKeepAlive`  |      Y      |
 
 ### Session
 
@@ -44,21 +44,21 @@
 
 | API Command    | PowerShell Command         | Implemented |
 |----------------|----------------------------|    :---:    |
-| add-network    | `New-CheckPointNetwork`    |      N      |
-| show-network   | `Get-CheckPointNetwork`    |      N      |
-| set-network    | `Set-CheckPointNetwork`    |      N      |
-| delete-network | `Remove-CheckPointNetwork` |      N      |
-| show-networks  | `Get-CheckPointNetworks`   |      N      |
+| add-network    | `New-CheckPointNetwork`    |      Y      |
+| show-network   | `Get-CheckPointNetwork`    |      Y      |
+| set-network    | `Set-CheckPointNetwork`    |      Y      |
+| delete-network | `Remove-CheckPointNetwork` |      Y      |
+| show-networks  | `Get-CheckPointNetworks`   |      Y      |
 
 ### Group
 
 | API Command  | PowerShell Command       | Implemented |
 |--------------|--------------------------|    :---:    |
-| add-group    | `New-CheckPointGroup`    |      N      |
-| show-group   | `Get-CheckPointGroup`    |      N      |
-| set-group    | `Set-CheckPointGroup`    |      N      |
-| delete-group | `Remove-CheckPointGroup` |      N      |
-| show-groups  | `Get-CheckPointGroups`   |      N      |
+| add-group    | `New-CheckPointGroup`    |      Y      |
+| show-group   | `Get-CheckPointGroup`    |      Y      |
+| set-group    | `Set-CheckPointGroup`    |      Y      |
+| delete-group | `Remove-CheckPointGroup` |      Y      |
+| show-groups  | `Get-CheckPointGroups`   |      Y      |
 
 ### Address Range
 
