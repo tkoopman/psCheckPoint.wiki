@@ -14,12 +14,12 @@
 
 | API Command                      | PowerShell Command                   | Implemented |
 |----------------------------------|--------------------------------------|    :---:    |
-| show-session                     | `Get-CheckPointSession`              |      N      |
+| show-session                     | `Get-CheckPointSession`              |      Y      |
 | set-session                      | `Set-CheckPointSession`              |      N      |
 | continue-session-in-smartconsole | `Close-CheckPointSession`            |      Y      |
 | show-last-published-session      | `Get-LastPublishedCheckPointSession` |      N      |
 | switch-session                   | `Switch-CheckPointSession`           |      N      |
-| show-sessions                    | `Get-CheckPointSessions`             |      N      |
+| show-sessions                    | `Get-CheckPointSessions`             |      Y      |
 
 ### Login Message
 
@@ -64,31 +64,31 @@
 
 | API Command          | PowerShell Command              | Implemented |
 |----------------------|---------------------------------|    :---:    |
-| add-address-range    | `New-CheckPointAddressRange`    |      N      |
-| show-address-range   | `Get-CheckPointAddressRange`    |      N      |
-| set-address-range    | `Set-CheckPointAddressRange`    |      N      |
-| delete-address-range | `Remove-CheckPointAddressRange` |      N      |
-| show-address-ranges  | `Get-CheckPointAddressRanges`   |      N      |
+| add-address-range    | `New-CheckPointAddressRange`    |      Y      |
+| show-address-range   | `Get-CheckPointAddressRange`    |      Y      |
+| set-address-range    | `Set-CheckPointAddressRange`    |      Y      |
+| delete-address-range | `Remove-CheckPointAddressRange` |      Y      |
+| show-address-ranges  | `Get-CheckPointAddressRanges`   |      Y      |
 
 ### Multicast Address Range
 
 | API Command                    | PowerShell Command                       | Implemented |
 |--------------------------------|------------------------------------------|    :---:    |
-| add-multicast-address-range    | `New-CheckPointMulticastAddressRange`    |      N      |
-| show-multicast-address-range   | `Get-CheckPointMulticastAddressRange`    |      N      |
-| set-multicast-address-range    | `Set-CheckPointMulticastAddressRange`    |      N      |
-| delete-multicast-address-range | `Remove-CheckPointMulticastAddressRange` |      N      |
-| show-multicast-address-ranges  | `Get-CheckPointMulticastAddressRanges`   |      N      |
+| add-multicast-address-range    | `New-CheckPointMulticastAddressRange`    |      Y      |
+| show-multicast-address-range   | `Get-CheckPointMulticastAddressRange`    |      Y      |
+| set-multicast-address-range    | `Set-CheckPointMulticastAddressRange`    |      Y      |
+| delete-multicast-address-range | `Remove-CheckPointMulticastAddressRange` |      Y      |
+| show-multicast-address-ranges  | `Get-CheckPointMulticastAddressRanges`   |      Y      |
 
 ### Group with exclusion
 
 | API Command                 | PowerShell Command                    | Implemented |
 |-----------------------------|---------------------------------------|    :---:    |
-| add-group-with-exclusion    | `New-CheckPointGroupWithExclusion`    |      N      |
-| show-group-with-exclusion   | `Get-CheckPointGroupWithExclusion`    |      N      |
-| set-group-with-exclusion    | `Set-CheckPointGroupWithExclusion`    |      N      |
-| delete-group-with-exclusion | `Remove-CheckPointGroupWithExclusion` |      N      |
-| show-groups-with-exclusion  | `Get-CheckPointGroupsWithExclusion`   |      N      |
+| add-group-with-exclusion    | `New-CheckPointGroupWithExclusion`    |      Y      |
+| show-group-with-exclusion   | `Get-CheckPointGroupWithExclusion`    |      Y      |
+| set-group-with-exclusion    | `Set-CheckPointGroupWithExclusion`    |      Y      |
+| delete-group-with-exclusion | `Remove-CheckPointGroupWithExclusion` |      Y      |
+| show-groups-with-exclusion  | `Get-CheckPointGroupsWithExclusion`   |      Y      |
 
 ### Simple Gateway
 
@@ -104,11 +104,11 @@
 
 | API Command          | PowerShell Command              | Implemented |
 |----------------------|---------------------------------|    :---:    |
-| add-security-zone    | `New-CheckPointSecurityZone`    |      N      |
-| show-security-zone   | `Get-CheckPointSecurityZone`    |      N      |
-| set-security-zone    | `Set-CheckPointSecurityZone`    |      N      |
-| delete-security-zone | `Remove-CheckPointSecurityZone` |      N      |
-| show-security-zones  | `Get-CheckPointSecurityZones`   |      N      |
+| add-security-zone    | `New-CheckPointSecurityZone`    |      Y      |
+| show-security-zone   | `Get-CheckPointSecurityZone`    |      Y      |
+| set-security-zone    | `Set-CheckPointSecurityZone`    |      Y      |
+| delete-security-zone | `Remove-CheckPointSecurityZone` |      Y      |
+| show-security-zones  | `Get-CheckPointSecurityZones`   |      Y      |
 
 ### Time
 
