@@ -28,6 +28,10 @@ Date and time fields like those found in the meta-info of objects is now returne
 ### Ignore-Warnings & Ignore-Errors options
 Both of these options have been removed and replaced with `-Ignore [No|Warnings|Errors]`. No being the default.
 
+### Host Interface Commands
+Both `New-CheckPointHostInterface` and `Remove-CheckPointHostInterface` commands have not been migrated. You can however access and modify interfaces via the returned Host object.
+If you were using these command and would like them back please log a Issue ticket and I will look at getting them added back in.
+
 ### Debugging
 -Debug option on commands will no longer output the raw JSON data. New command `Debug-CheckPointSession` has been added for this reason. It can be used to write all raw JSON data to a text file for debugging purposes.
 
