@@ -10,7 +10,7 @@ I have been developing a standard .NET class library for communicating with the 
 v1.0.0+
 
 ## I don't want to use the new version. Can I continue using the older version?
-Yes. Just install any release prior to 1.0.0.
+Yes. Just install and import any release prior to 1.0.0. You can even have both versions installed and just import the version you want to use before running the commands.
 
 ### Continue using older version
 Installing: `Install-Module -Name psCheckPoint -MaximumVersion 0.9 [-scope CurrentUser]`
