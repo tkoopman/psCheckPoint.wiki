@@ -16,7 +16,7 @@ Yes. Just install any release prior to 1.0.0.
 Installing: `Install-Module -Name psCheckPoint -MaximumVersion 0.9 [-scope CurrentUser]`
 Importing Module: `Import-Module psCheckPoint -MaximumVersion 0.9`
 
-## OK So what does this mean for me as a existing user of psCheckPoint?
+## OK, So what does this mean for me as a existing user of psCheckPoint?
 While I am trying not to change commands to much some changes have to be made. Below is the list of known differences.
 
 ### Returned Results
