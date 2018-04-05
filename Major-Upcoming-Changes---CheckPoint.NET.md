@@ -1,0 +1,38 @@
+# Major Upcoming Changes - FAQ
+## What is changing?
+I have been developing a standard .NET class library for communicating with the Check Point API. This change will be making it so psCheckPoint uses this class library instead of implementing it all itself. While this may initially cause some pain in small changes to commands and results, long term the benefits win.
+
+* All core components are in a central, tested, library.
+* As CheckPoint.NET is used in multiple places, any bugs found will be fixed for everyone, quickly and easily.
+* ...
+
+## What version will this be implemented in?
+v1.0.0+
+
+## I don't want to use the new version. Can I continue using the older version?
+Yes. Just install any release prior to 1.0.0.
+
+### Continue using older version
+Installing: `Install-Module -Name psCheckPoint -MaximumVersion 0.9 [-scope CurrentUser]`
+Importing Module: `Import-Module psCheckPoint -MaximumVersion 0.9`
+
+## OK So what does this mean for me as a existing user of psCheckPoint?
+While I am trying not to change commands to much some changes have to be made. Below is the list of known differences.
+
+### Returned Results
+Previously the objects returned where basic objects with just the properties included. Now we will be returning the CheckPoint.NET objects. Most common properties have the same name in these new classes and as such shouldn't cause too many problems, details of these changes will be listed below. That said there is a lot more to these returned objects, which you can use if you want. Have a look at CheckPoint.NET documentation to see more.
+
+### Date and Time Fields
+Date and time fields like those found in the meta-info of objects is now returned as a DateTime class
+
+### Ignore-Warnings & Ignore-Errors options
+Both of these options have been removed and replaced with `-Ignore [No|Warnings|Errors]`. No being the default.
+
+### Debugging
+-Debug option on commands will no longer output the raw JSON data. New command `Debug-CheckPointSession` has been added for this reason. It can be used to write all raw JSON data to a text file for debugging purposes.
+
+``` powershell
+Debug-CheckPointSession -FileName debug.txt
+...
+Debug-CheckPointSession -Disable
+```
