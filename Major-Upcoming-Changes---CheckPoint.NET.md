@@ -25,6 +25,9 @@ Previously the objects returned where basic objects with just the properties inc
 ### Date and Time Fields
 Date and time fields like those found in the meta-info of objects is now returned as a DateTime class
 
+### Get-CheckPointFullObject
+This command no longer contains a Session parameter. Objects will be reloaded from the same session that were found/created from.
+
 ### Ignore-Warnings & Ignore-Errors options
 Both of these options have been removed and replaced with `-Ignore [No|Warnings|Errors]`. No being the default.
 
