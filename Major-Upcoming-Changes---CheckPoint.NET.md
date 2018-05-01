@@ -28,6 +28,9 @@ Date and time fields like those found in the meta-info of objects is now returne
 ### Get-CheckPointFullObject
 This command no longer contains a Session parameter. Objects will be reloaded from the same session that were found/created from.
 
+### Export-CheckPointObjects
+Export has been re-written. It now outputs either raw JSON or HTML only and ConvertTo-CheckPointHTML has been merged into the one command. Valid input objects has changed to either a string (Where used will be done on each string), or any standard Check Point object. You can no longer pipe in output from Get-CheckPointWhereUsed, but as before Where Used is automatically done unless disabled.
+
 ### Ignore-Warnings & Ignore-Errors options
 Both of these options have been removed and replaced with `-Ignore [No|Warnings|Errors]`. No being the default.
 
