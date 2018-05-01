@@ -42,7 +42,7 @@ If you were using these command and would like them back please log a Issue tick
 -Debug option on commands will no longer output the raw JSON data. New command `Debug-CheckPointSession` has been added for this reason. It can be used to write all raw JSON data to a text file for debugging purposes.
 
 ``` powershell
-Debug-CheckPointSession -FileName debug.txt
+Debug-CheckPointSession -Path debug.txt
 ...
 Debug-CheckPointSession -Disable
 ```
