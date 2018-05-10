@@ -19,6 +19,9 @@ Importing Module: `Import-Module psCheckPoint -MaximumVersion 0.9`
 ## OK, So what does this mean for me as a existing user of psCheckPoint?
 While I am trying not to change commands to much some changes have to be made. Below is the list of known differences.
 
+### Open-CheckPointSession
+The option `-NoCertificateValidation` has been removed and replaced with both `-CertificateHash` and `-CertificateValidation`. The equivalent of `-NoCertificateValidation` is `-CertificateValidation None` but I highly recommend not using this option in a production environment. Instead use `-CertificateHash <HASH>` to verify the server's certificate.
+
 ### Returned Results
 Previously the objects returned where basic objects with just the properties included. Now we will be returning the CheckPoint.NET objects. Most common properties have the same name in these new classes and as such shouldn't cause too many problems, details of these changes will be listed below. That said there is a lot more to these returned objects, which you can use if you want. Have a look at CheckPoint.NET documentation to see more.
 
