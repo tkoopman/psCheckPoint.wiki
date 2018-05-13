@@ -1,10 +1,6 @@
 # Major Upcoming Changes - FAQ
 ## What is changing?
-I have been developing a standard .NET class library for communicating with the Check Point API. This change will be making it so psCheckPoint uses this class library instead of implementing it all itself. While this may initially cause some pain in small changes to commands and results, long term the benefits win.
-
-* All core components are in a central, tested, library.
-* As CheckPoint.NET is used in multiple places, any bugs found will be fixed for everyone, quickly and easily.
-* ...
+I have been developing a standard .NET class library for communicating with the Check Point API. This change will be making it so psCheckPoint uses this class library instead of implementing it all itself.
 
 ## What version will this be implemented in?
 v1.0.0+
