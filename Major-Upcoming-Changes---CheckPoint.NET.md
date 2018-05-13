@@ -22,17 +22,19 @@ While I am trying not to change commands to much some changes have to be made. B
 ### Open-CheckPointSession
 The option `-NoCertificateValidation` has been removed and replaced with both `-CertificateHash` and `-CertificateValidation`. The equivalent of `-NoCertificateValidation` is `-CertificateValidation None` but I highly recommend not using this option in a production environment. Instead use `-CertificateHash <HASH>` to verify the server's certificate.
 
+If you need to find out the hash of your management server or gateway you can use the command `Get-CheckPointHash`.
+
 ### Returned Results
 Previously the objects returned where basic objects with just the properties included. Now we will be returning the CheckPoint.NET objects. Most common properties have the same name in these new classes and as such shouldn't cause too many problems, details of these changes will be listed below. That said there is a lot more to these returned objects, which you can use if you want. Have a look at CheckPoint.NET documentation to see more.
 
 ### Date and Time Fields
-Date and time fields like those found in the meta-info of objects is now returned as a DateTime class
+Date and time fields like those found in the meta-info of objects is now returned as a DateTime class.
 
 ### Get-CheckPointFullObject
-This command no longer contains a Session parameter. Objects will be reloaded from the same session that were found/created from.
+This command no longer contains a Session parameter. Objects will be reloaded from the same session that they were found/created from.
 
 ### Export-CheckPointObjects
-Export has been re-written. It now outputs either raw JSON or HTML only and ConvertTo-CheckPointHTML has been merged into the one command. Valid input objects has changed to either a string (Where used will be done on each string), or any standard Check Point object. You can no longer pipe in output from Get-CheckPointWhereUsed, but as before Where Used is automatically done unless disabled.
+Export has been re-written including addressing a number of bugs in the original HTML output. It now outputs either raw JSON or HTML only and as such ConvertTo-CheckPointHTML has been removed. Valid input objects has changed to either a string (Where used will be done on each string), or any standard Check Point object. You can no longer pipe in output from Get-CheckPointWhereUsed, but as before Where Used is automatically done unless disabled.
 
 ### Ignore-Warnings & Ignore-Errors options
 Both of these options have been removed and replaced with `-Ignore [No|Warnings|Errors]`. No being the default.
