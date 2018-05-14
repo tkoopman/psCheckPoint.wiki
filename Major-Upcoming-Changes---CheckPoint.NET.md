@@ -18,7 +18,7 @@ While I am trying not to change commands to much some changes have to be made. B
 ### Open-CheckPointSession
 The option `-NoCertificateValidation` has been removed and replaced with both `-CertificateHash` and `-CertificateValidation`. The equivalent of `-NoCertificateValidation` is `-CertificateValidation None` but I highly recommend not using this option in a production environment. Instead use `-CertificateHash <HASH>` to verify the server's certificate.
 
-If you need to find out the hash of your management server or gateway you can use the command `Get-CheckPointHash`.
+If you need to find out the hash of your management server or gateway you can use the command `Get-CheckPointHash`. If you have problems running the to get the hash run `[System.Net.ServicePointManager]::ServerCertificateValidationCallback = { $true }` first.
 
 ### Returned Results
 Previously the objects returned where basic objects with just the properties included. Now we will be returning the CheckPoint.NET objects. Most common properties have the same name in these new classes and as such shouldn't cause too many problems, details of these changes will be listed below. That said there is a lot more to these returned objects, which you can use if you want. Have a look at CheckPoint.NET documentation to see more.
